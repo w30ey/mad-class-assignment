@@ -1,4 +1,4 @@
-GROUP ASSIGNMENT
+GROUP MEMBER
 
 Leul Yeshitila
 Meklit Yikuno
